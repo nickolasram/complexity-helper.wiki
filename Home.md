@@ -8,6 +8,7 @@ Follow BEM practices
 ## CSS File Structure:
 * At the top of the file are the :root, *, and body rules
 * Below that are all the typography rules
+* Below that are the wrapper and banner rules
 * Deliniate individual pages with comments such as
 
 /* ==========
@@ -29,5 +30,3 @@ e.g.
 [rules for class 1]
 
 [rules for class 2]
-
-* The same applies for classes that span across multiple pages
