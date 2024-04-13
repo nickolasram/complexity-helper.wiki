@@ -3,7 +3,7 @@
 ![Complexity Helper Dev Map](https://github.com/nickolasram/complexity-helper/assets/91910852/7866cd9f-5e1b-4b4e-b46e-6147101eeab1)
 
 # Styling Conventions:
-## class naming convention:
+## Class Naming Convention:
 Follow BEM practices
 ## CSS File Structure:
 * At the top of the file are the :root, *, and body rules
