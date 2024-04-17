@@ -2,6 +2,13 @@
 
 ![Complexity Helper Dev Map](https://github.com/nickolasram/complexity-helper/assets/91910852/7866cd9f-5e1b-4b4e-b46e-6147101eeab1)
 
+# Git Branch Naming Convention
+<category>-<issue id>-<brief name>-<part #>
+
+# User Stories and Issues
+* User stories should have a list of tasks attached to them
+* Issues, ideally, should mention the prequesite task
+
 # Styling Conventions:
 ## Class Naming Convention:
 Follow BEM practices
