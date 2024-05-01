@@ -1,7 +1,7 @@
 # Tutorials
 ## level
 * Introductory: 0
-* Novie: 1
+* Novice: 1
 * Intermediate: 2
 * Advanced: 3
 ## type
